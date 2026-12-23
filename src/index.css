@@ -87,3 +87,29 @@ body {
 .center {
   text-align: center;
 }
+
+/* Error message */
+.error-message {
+  color: #ff6b6b;
+  text-align: center;
+  font-weight: bold;
+  margin: 1rem auto;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    .input-group {
+      flex-direction: column;
+      gap: 0;
+    }
+  
+
+  #result {
+    border-spacing: 0.4rem;
+    font-size: 0.7rem;
+  }
+
+  #result tbody {
+    font-size: 0.7rem;
+  }
+}
